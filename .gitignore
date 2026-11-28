@@ -11,3 +11,45 @@ entities.json
 .qoder/
 
 nul
+
+# ---- 大文件（不入库）----
+# 目的只有一个：别把二进制资产提交进 GitHub。
+# 判据不是「多大算大」，而是「能不能从别处重新得到」——
+# 能从模型/工具重新导出的，一律不入库。
+
+# 模型权重（GGUF / ONNX / safetensors / PyTorch）
+*.gguf
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# 从模型提取的裸权重（ColBERT 投影层等）
+# 提取方法见 llama-multivec/docs/05-colbert投影层.md
+weights/
+*.f16
+*.f32
+*.npy
+*.npz
+
+# 数据库与索引
+*.tdb
+*.tdb.*
+*.sqlite
+*.sqlite3
+
+# 压缩包与镜像
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.iso
+
+# 构建与运行产物
+*.wasm
+*.o
+*.obj
+*.lib
+*.a
