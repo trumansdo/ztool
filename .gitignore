@@ -53,3 +53,6 @@ weights/
 *.obj
 *.lib
 *.a
+
+# 已独立为 trumansdo/dayu-mem-sys（2026-12-04）
+dayu-mem-sys/

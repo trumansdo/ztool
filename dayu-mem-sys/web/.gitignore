@@ -1,6 +1,0 @@
-# trunk 产物
-/dist
-# cargo 产物
-/target
-# npm
-/node_modules
