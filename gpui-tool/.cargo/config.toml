@@ -1,0 +1,8 @@
+# gpui-tool 项目级 cargo 配置
+# 覆盖全局配置中的 rust-lld.exe（导致 windows crate 链接栈溢出）
+
+[build]
+rustflags = []
+
+[target.x86_64-pc-windows-msvc]
+linker = "link.exe"
